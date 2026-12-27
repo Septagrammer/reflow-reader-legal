@@ -31,8 +31,8 @@ Reflow Reader is not directed to children under 13 and collects no personal data
 
 ## Changes to this policy
 
-If this policy changes, the updated version will be published at https://septagrammer.github.io/pdfer-legal/privacy/ with a new effective date.
+If this policy changes, the updated version will be published at https://septagrammer.github.io/reflow-reader-legal/privacy/ with a new effective date.
 
 ## Contact
 
-If you have questions about this policy, open an issue at https://github.com/Septagrammer/pdfer-legal/issues
+If you have questions about this policy, open an issue at https://github.com/Septagrammer/reflow-reader-legal/issues
