@@ -1,6 +1,6 @@
-# PDFer
+# Reflow Reader
 
-PDFer is a reader for PDF and DjVu documents that recognizes scanned pages on your device.
+Reflow Reader is a reader for PDF, DjVu and e-book files that recognizes scanned pages on your device.
 
 - [Privacy Policy](privacy/)
 - [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (Apple Standard EULA, for the App Store version)
