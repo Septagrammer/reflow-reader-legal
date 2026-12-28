@@ -1,8 +1,8 @@
 # Reflow Reader Privacy Policy
 
-Effective date: December 27, 2026
+Effective date: December 28, 2026
 
-Reflow Reader is a reader for PDF and DjVu documents, including scanned ones, and for e-books. It recognizes the text of each page on your device and shows it as adjustable, reflowed text. It works without an account, servers, advertising or analytics. This policy applies to Reflow Reader for iPhone and iPad.
+Reflow Reader is a reader for PDF and DjVu documents, including scanned ones, and for e-books. It recognizes the text of each page on your device and shows it as adjustable, reflowed text. It works without an account, servers, advertising or analytics. This policy applies to Reflow Reader for iPhone.
 
 ## Summary
 
@@ -19,11 +19,11 @@ Your device may include this data in its own backups, such as iCloud Backup, acc
 
 ## Network access
 
-Reflow Reader makes no network requests of its own. Text recognition and language detection use frameworks built into iOS and iPadOS. Links to this policy and to licenses open in your browser only when you tap them.
+Reflow Reader sends none of your documents, text or settings anywhere. Text recognition and language detection use frameworks built into iOS. The only network use is the App Store purchase system described below. Links to this policy, the terms of use, support and licenses open in your browser only when you tap them.
 
 ## Purchases
 
-Purchases, if the app offers any, are processed by the App Store. The developer does not receive your payment information.
+Reflow Reader offers a free 3-day trial and a one-time purchase of the full version. Both are handled by the App Store under your Apple Account: the app asks the App Store for the price, for the purchase itself and for whether the trial or the full version belongs to your account. The developer does not receive your name, Apple Account or payment information. The app keeps the result (trial start date, full version owned) on your device so it can open without a connection.
 
 ## Children
 
@@ -35,4 +35,4 @@ If this policy changes, the updated version will be published at https://septagr
 
 ## Contact
 
-If you have questions about this policy, open an issue at https://github.com/Septagrammer/reflow-reader-legal/issues
+If you have questions about this policy, write to septa.support@icloud.com
