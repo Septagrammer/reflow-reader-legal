@@ -1,6 +1,6 @@
 # Reflow Reader Support
 
-Reflow Reader is a reader for iPhone that turns PDF and DjVu pages, including scans, into clean text you can resize and restyle. It also opens e-books.
+Reflow Reader is a reader for iPhone and iPad that turns PDF and DjVu pages, including scans, into clean text you can resize and restyle. It also opens e-books.
 
 ## Getting started
 
@@ -14,8 +14,17 @@ Reflow Reader is a reader for iPhone that turns PDF and DjVu pages, including sc
 
 - Text settings (the gear icon) change the theme, font, size, line spacing, margins and justification.
 - The **More** menu has Contents, Search, bookmarks, Share page text and Go to page.
-- Text is recognized on your iPhone, page by page. The first search in a long scanned document takes a while because every page has to be recognized once.
-- A password-protected PDF asks for its password when you import it. The password is kept in the iPhone Keychain.
+- Text is recognized on your device, page by page. The first search in a long scanned document takes a while because every page has to be recognized once.
+- A password-protected PDF asks for its password when you import it. The password is kept in the Keychain of that device.
+
+## iCloud Sync
+
+- iCloud Sync is off until you turn it on: Library > the **i** button > **iCloud Sync**. Turn it on on each device.
+- It keeps your documents, their titles, the page you are on and your bookmarks the same on your iPhone and iPad. They are stored in your own private iCloud and count toward your iCloud storage.
+- A document you delete on one device is removed from the others and from iCloud.
+- Text settings and passwords of protected PDFs are not synced. A protected PDF asks for its password once on each device.
+- Pages are recognized again on each device, so a document that has just arrived needs a moment per page.
+- If the status says sync is paused, check that you are signed in to iCloud in Settings and that iCloud has free space, then tap **Retry Sync**. Your local library is never removed by a sync problem.
 
 ## Recognition quality
 
@@ -28,12 +37,12 @@ Reflow Reader is a reader for iPhone that turns PDF and DjVu pages, including sc
 
 - Reflow Reader is free to download. The 3-day free trial unlocks everything and does not turn into a charge.
 - After the trial, reading requires the full version: a one-time purchase, not a subscription. The current price is shown in the app.
-- On a new iPhone, open About > Full version and tap **Restore Purchases**.
+- The purchase covers your iPhone and iPad. On another device, open About > Full version and tap **Restore Purchases**.
 - Refunds are handled by Apple: [reportaproblem.apple.com](https://reportaproblem.apple.com/).
 
 ## Privacy
 
-Your documents never leave your iPhone. See the [Privacy Policy](../privacy/).
+Your documents stay on your device. They leave it only if you turn on iCloud Sync, and then go to your own private iCloud. See the [Privacy Policy](../privacy/).
 
 ## Contact
 
